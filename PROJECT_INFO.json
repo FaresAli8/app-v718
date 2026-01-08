@@ -1,0 +1,13 @@
+{
+  "project_name": "SmartQR",
+  "type": "Android App",
+  "tech_stack": ["Kotlin", "Jetpack Compose", "CameraX", "ML Kit Barcode Scanning", "ZXing"],
+  "features": [
+    "Real-time QR scanning using ML Kit",
+    "Flashlight support during scanning",
+    "QR generation for text and URLs",
+    "Modern Material 3 Design",
+    "Version Catalog for dependency management"
+  ],
+  "build_system": "Gradle Kotlin DSL (8.2.2)"
+}
